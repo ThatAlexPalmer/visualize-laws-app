@@ -67,7 +67,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.2",
     "hyparquet": "^1.35.2",
-    "prisma": "^6.19.3",
+    "prisma": "^8.0.1",
     "tsx": "^4.23.16",
     "typescript": "^5.7.2"
   },
